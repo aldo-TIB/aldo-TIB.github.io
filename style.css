@@ -1,25 +1,73 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #961717;
-    margin: 50px;
-    padding: 0;
+    margin: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 5px solid #0f0707;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
+.btn-utama {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 1px solid #1e40af;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-utama:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+.btn-utama:active {
+  transform: translateY(0) scale(0.98);
+}
+
+
+
 h1 {
-    color:#961717
+    color:#4a0000
 }
 
 h2 {
-    color:aqua
+    color:rgb(0, 0, 0)
 }
 
 p {
     font-size: 18px;
-    color: #9f0202;
+    color: #5a0101;
 }
 
 .highlight {
     background-color: #f0f0f0;
     padding: 10px;
-    border-radius: 5px;
+    border-radius: 10px;
+    border: 1px solid #0f0707;
 }
+
+@keyframes mengambang {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+img {
+    animation: mengambang 3s ease-in-out infinite;
+}
+
+.gambar-hero {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #111;
+    animation: mengambang 3s ease-in-out infinite;
+}
+
